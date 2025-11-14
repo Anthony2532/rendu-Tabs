@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spider-Man</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Bouton Dark Mode -->
+  <button id="toggle"> Dark Mode</button>
+
+  <header>
+    <h1>Spider-Man</h1>
+    <p class="subtitle">Les trois visages du héros</p>
+  </header>
+
+  <main>
+
+    <section class="citation">
+      <p>"Un grand pouvoir implique de grandes responsabilités."</p>
+    </section>
+
+    <div class="tabs">
+  <button class="tab" data-target="t1">Tobey Maguire</button>
+  <button class="tab" data-target="t2">Andrew Garfield</button>
+  <button class="tab" data-target="t3">Tom Holland</button>
+</div>
+
+<div id="t1" class="content">Dans sa trilogie, Tobey affronte le Bouffon Vert, le Docteur Octopus, l’Homme-Sable, Venom et Harry en nouveau Bouffon.</div>
+<div id="t2" class="content" style="display:none;">Dans ses films, Andrew combat le Lézard, Electro et une version du Bouffon incarnée par Harry Osborn.</div>
+<div id="t3" class="content" style="display:none;">Dans le MCU, Tom fait face au Vautour, à Mysterio et ensuite à plusieurs ennemis du multivers dans No Way Home.</div>
+
+
+    <!-- Tobey Maguire -->
+    <section class="film-block">
+      <img src="tb.jpg" alt="Tobey Maguire" class="image-left">
+      <div class="text-block">
+        <h2>Tobey Maguire – Spider-Man (2002-2007)</h2>
+        <p>Le tout premier Spider-Man au cinéma, réalisé par Sam Raimi.  
+        Une trilogie culte qui a posé les bases du héros moderne.</p>
+      </div>
+    </section>
+
+    <!-- Andrew Garfield -->
+    <section class="film-block reverse">
+      <img src="ag.jpg" alt="Andrew Garfield" class="image-right">
+      <div class="text-block">
+        <h2>Andrew Garfield – The Amazing Spider-Man (2012-2014)</h2>
+        <p>Un Spider-Man plus nerveux, plus humain, marqué par une histoire d’amour tragique avec Gwen Stacy.</p>
+      </div>
+    </section>
+
+    <!-- Tom Holland -->
+    <section class="film-block">
+      <img src="th.jpg" alt="Tom Holland" class="image-left">
+      <div class="text-block">
+        <h2>Tom Holland – Spider-Man (2017-2025)</h2>
+        <p>Le Spider-Man du MCU, jeune, spontané, et soutenu par les Avengers.</p>
+      </div>
+    </section>
+
+    <section class="citation">
+      <p>"Il y a un héros en chacun de nous."</p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2025 – Site fan de Spider-Man</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

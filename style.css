@@ -1,0 +1,161 @@
+/* Reset global */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Corps - clair par défaut */
+body {
+  background-color: white;
+  color: black;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 20px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* Dark mode */
+body.dark-mode {
+  background-color: #1a1a1a;
+  color: #f0f0f0;
+}
+
+/* Titres */
+h1 {
+  color: red;
+  font-size: 40px;
+  margin-bottom: 10px;
+  transition: color 0.3s;
+}
+
+body.dark-mode h1 {
+  color: #ff4d4d;
+}
+
+.subtitle {
+  font-style: italic;
+  color: gray;
+  margin-bottom: 30px;
+}
+
+body.dark-mode .subtitle {
+  color: #bbb;
+}
+
+/* Citations */
+.citation p {
+  font-weight: bold;
+  color: red;
+  background-color: #ffeaea;
+  border-radius: 10px;
+  padding: 10px;
+  margin: 20px auto;
+  width: fit-content;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+body.dark-mode .citation p {
+  color: #f0f0f0;
+  background-color: #333;
+}
+
+/* Blocs films */
+.film-block {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 40px 0;
+  flex-wrap: wrap;
+}
+
+.film-block.reverse {
+  flex-direction: row-reverse;
+}
+
+.film-block img {
+  width: 300px;
+  border-radius: 15px;
+  margin: 10px;
+}
+
+/* Textes des films */
+.text-block {
+  max-width: 400px;
+  text-align: left;
+  margin: 10px;
+}
+
+.text-block h2 {
+  color: red;
+  font-size: 22px;
+  margin-bottom: 10px;
+  transition: color 0.3s;
+}
+
+body.dark-mode .text-block h2 {
+  color: #f0f0f0;
+}
+
+/* Footer */
+footer {
+  margin-top: 40px;
+  font-size: 14px;
+  color: gray;
+  transition: color 0.3s;
+}
+
+body.dark-mode footer {
+  color: #ccc;
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.tab {
+  padding: 6px 12px;
+  cursor: pointer;
+  border: 1px solid black;
+  background-color: white;
+  color: red;
+  border-radius: 10px;
+  font-weight: bold;
+  transition: transform 0.3s, background-color 0.3s, color 0.3s;
+}
+
+body.dark-mode .tab {
+  border: 1px solid #f0f0f0;
+  background-color: #333;
+  color: #f0f0f0;
+}
+
+.tab:hover {
+  transform: scale(1.05);
+  background-color: #ffeaea;
+}
+
+body.dark-mode .tab:hover {
+  background-color: #444;
+}
+
+/* Contenus */
+.content {
+  font-weight: bold;
+  color: red;
+  background-color: #ffeaea;
+  border-radius: 10px;
+  padding: 10px;
+  margin: 20px auto;
+  width: fit-content;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+body.dark-mode .content {
+  color: #f0f0f0;
+  background-color: #333;
+}
